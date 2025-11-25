@@ -1,0 +1,34 @@
+{
+  "ticketCategory_1402759306062987305": "1442659200856621220",
+  "ticketNumber_1402759306062987305": 1,
+  "products_1402759306062987305": [
+    {
+      "id": "custom_1764029618515",
+      "name": "Support",
+      "description": "Support for help",
+      "emoji": "<:1918discordstaffblackred:1342771914971811861>"
+    },
+    {
+      "id": "custom_1764029681473",
+      "name": "PERM SPOOFER",
+      "description": "FIX BAN VPN",
+      "emoji": "<a:system:1348221454231015484>"
+    },
+    {
+      "id": "custom_1764029785683",
+      "name": "TEMP SPOOFER",
+      "description": "FIX BAN VPN",
+      "emoji": "<:discotoolsxyzicon2:1399259911237406835>"
+    },
+    {
+      "id": "custom_1764029977920",
+      "name": "Hack Black Ops",
+      "description": "SHADOW CORE",
+      "emoji": "<a:Black_ak2:1353742510177910909>"
+    }
+  ],
+  "customCommands_1402759306062987305": {
+    "hi": "احبك"
+  },
+  "logChannel_1402759306062987305": "1402798434049720361"
+}

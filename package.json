@@ -1,0 +1,24 @@
+{
+  "name": "TicketBot",
+  "version": "2.0.0",
+  "description": "Discord Tickets Bot With Menu System",
+  "main": "bot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node bot.js"
+  },
+  "keywords": [
+    "ticket-bot",
+    "discord-bot"
+  ],
+  "author": "Premium Bot",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.1",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "figlet": "^1.7.0",
+    "archiver": "^6.0.1"
+  }
+}
